@@ -1,0 +1,1 @@
+{ "compilerOptions": { "target": "ES2022", "module": "CommonJS", "strict": false, "types": ["node"] }, "files": ["server.ts"] }

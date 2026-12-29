@@ -1,0 +1,22 @@
+<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/style.css"><title>ডা. হাসান মাহবুব - সিরিয়াল</title></head><body>
+<nav><b data-k="name"></b><a href="#about">পরিচিতি</a><a href="#chamber">চেম্বার</a><a class="login" href="/admin">লগইন</a></nav>
+<header class="hero"><div class="wrap">
+<div><h1 data-k="name"></h1><p class="lead" data-k="title"></p><p data-k="degrees"></p><p data-k="workplace"></p>
+<a class="btn" href="#book">সিরিয়াল বুক করুন</a></div>
+<img id="photo" alt="ডাক্তারের ছবি" hidden>
+</div>
+<svg viewBox="0 0 600 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 35H190l14-10 14 10h18l12-30 16 52 14-22h28q18-24 36 0H600"/></svg></header>
+<section class="live" aria-live="polite"><div class="wrap">
+<div id="idle">লাইভ সিরিয়াল: আজকের রোগী দেখা শুরু হলে এখানে দেখা যাবে।</div>
+<div id="running" hidden><span>এখন চলছে সিরিয়াল</span><b id="now"></b><span id="counts"></span></div>
+</div></section>
+<main class="wrap">
+<p class="card" id="notice" data-k="notice" hidden></p>
+<section id="book" class="split"><div><h2>সিরিয়াল বুক করুন</h2>
+<ol><li>তারিখ, রোগীর নাম ও মোবাইল নম্বর দিন।</li><li>সিরিয়াল স্লিপ ডাউনলোড করে রাখুন।</li><li>চেম্বারের দিন লাইভ সিরিয়াল দেখে রওনা দিন।</li></ol></div>
+<div><form id="f" class="card"><label for="date">তারিখ</label><input id="date" type="date" required><label for="name">রোগীর নাম</label><input id="name" required maxlength="60"><label for="phone">মোবাইল নম্বর</label><input id="phone" type="tel" required placeholder="01XXXXXXXXX"><button>সিরিয়াল নিন</button><p id="msg" role="alert"></p></form>
+<div class="card" id="slip" hidden>আপনার সিরিয়াল<div id="no"></div><button type="button" id="dl">স্লিপ ডাউনলোড করুন</button></div></div></section>
+<section id="about" class="split"><div><h2>ডাক্তার পরিচিতি</h2><p data-k="about"></p></div><div><h2>যেসব সেবা দেন</h2><ul id="services"></ul></div></section>
+<section id="chamber"><h2>চেম্বার ও যোগাযোগ</h2><div class="card split"><div><p data-k="chamber"></p><p>সময়: <span data-k="time"></span></p></div><div><p>নতুন রোগী ৳<span data-k="newFee"></span>, পুরাতন রোগী ৳<span data-k="oldFee"></span></p><p>সিরিয়াল: <a data-tel="phone"></a><br>সহকারী: <a data-tel="assistant"></a></p></div></div></section>
+</main><footer><span data-k="name"></span>, <span data-k="chamber"></span></footer>
+<script type="module" src="/index.js"></script></body></html>

@@ -1,0 +1,11 @@
+<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/style.css"><title>ডাক্তার ও কর্মী প্যানেল</title></head><body><nav><b>ডাক্তার ও কর্মী প্যানেল</b><a href="/">ওয়েবসাইট</a></nav><main class="wrap">
+<h1>লগইন</h1>
+<form id="login"><label for="pw">পাসওয়ার্ড</label><input id="pw" type="password" required><button>লগইন</button></form>
+<p id="msg" role="alert"></p>
+<div id="panel" hidden>
+<input id="date" type="date" aria-label="তারিখ"><section data-tab="home"><h2>দিনের হিসাব</h2><div id="stats" class="stats"></div><div class="card now"><div id="current"></div><button type="button" id="next">পরের রোগী ডাকুন</button></div></section><section data-tab="patients" hidden><h2>রোগীর তালিকা</h2><ul id="list"></ul>
+<h2>নিজে সিরিয়াল যোগ করুন</h2><form id="add"><input id="name" placeholder="রোগীর নাম" required><input id="phone" placeholder="মোবাইল" required><button>উপরের তারিখে যোগ করুন</button></form>
+</section><section data-tab="history" hidden><h2>রোগীর ইতিহাস</h2><input id="q" placeholder="নাম বা মোবাইল দিয়ে খুঁজুন" aria-label="রোগী খুঁজুন"><div class="scroll"><table><thead><tr><th>রোগী</th><th>মোবাইল</th><th>কতদিন দেখিয়েছেন</th><th>আসেননি</th><th>শেষ দেখা</th></tr></thead><tbody id="history"></tbody></table></div>
+</section><section data-tab="owner" hidden><div id="owner"><details><summary><h2 style="display:inline-block">ওয়েবসাইটের তথ্য বদলান</h2></summary><form id="info"><div id="fields"></div><label>ছবি<input id="file" type="file" accept="image/*"></label><button>সেভ করুন</button></form></details>
+<h2>ব্যাকআপ</h2><button id="backup">ব্যাকআপ নামান</button><label>ব্যাকআপ ফিরিয়ে আনুন<input id="restore" type="file" accept=".json"></label></div>
+</section><div class="tabs"><button type="button" data-go="home">ড্যাশবোর্ড</button><button type="button" data-go="patients">রোগী</button><button type="button" data-go="history">ইতিহাস</button><button type="button" data-go="owner">সেটিংস</button></div></div></main><script type="module" src="/admin.js"></script></body></html>
